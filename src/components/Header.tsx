@@ -18,7 +18,7 @@ export default function Header() {
   }, []);
 
   useEffect(() => {
-    const sections = ["home", "about", "products", "sustainability", "export", "contact"];
+    const sections = ["home", "about", "products", "glass-bottles", "sustainability", "export", "contact"];
     const observers: IntersectionObserver[] = [];
     sections.forEach((id) => {
       const el = document.getElementById(id);
@@ -37,6 +37,7 @@ export default function Header() {
     { name: "Home", href: "/#home", id: "home" },
     { name: "About", href: "/#about", id: "about" },
     { name: "Products", href: "/#products", id: "products" },
+    { name: "Glass Bottles", href: "/glass-bottles", id: "glass-bottles" },
     { name: "Sustainability", href: "/#sustainability", id: "sustainability" },
     { name: "Export", href: "/#export", id: "export" },
     { name: "Contact", href: "/#contact", id: "contact" },

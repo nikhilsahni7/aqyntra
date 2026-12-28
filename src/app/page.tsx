@@ -4,6 +4,7 @@ import Features from "@/components/Features";
 import About from "@/components/About";
 import CompanyPositioning from "@/components/CompanyPositioning";
 import Products from "@/components/Products";
+import GlassBottles from "@/components/GlassBottles";
 import Export from "@/components/Export";
 import Sustainability from "@/components/Sustainability";
 import Contact from "@/components/Contact";
@@ -31,6 +32,9 @@ export default function Home() {
 
         {/* Sizes, Preforms, and Private Label Catalog */}
         <Products />
+
+        {/* 60 ml & 100 ml Glass Bottles for Juices & Wellness Shots */}
+        <GlassBottles />
 
         {/* Global Export Section */}
         <Export />

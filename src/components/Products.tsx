@@ -48,6 +48,19 @@ const products = [
       "Flexible MOQ programs available subject to production schedules.",
     ],
   },
+  {
+    id: "glass",
+    title: "Glass Shot Bottles",
+    subtitle: "60ml · 100ml Formats",
+    image: "/glass-60ml-round-shot.webp",
+    desc: "Empty 60 ml round shot and 100 ml marasca-style glass bottles for beverage brands and contract bottlers — ideal for ginger shots, turmeric blends and single-serve juices.",
+    specs: [
+      "60 ml Round shot bottle for concentrated wellness shots",
+      "100 ml Marasca-style square bottle for single-serve juices",
+      "Bottle profiles, neck finishes & closure options compared per line",
+      "Dimensions and neck finish confirmed with your quotation",
+    ],
+  },
 ];
 
 const specVariants: Variants = {

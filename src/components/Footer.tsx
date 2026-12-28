@@ -72,10 +72,16 @@ export default function Footer() {
             Quick Links
           </h4>
           <ul className="flex flex-col gap-2 text-[13px] text-petal/50">
-            {["Home", "About", "Products", "Sustainability", "Export", "Privacy Policy"].map((name) => (
+            {["Home", "About", "Products", "Glass Bottles", "Sustainability", "Export", "Privacy Policy"].map((name) => (
               <li key={name}>
                 <a
-                  href={name === "Privacy Policy" ? "/privacy" : `/#${name.toLowerCase()}`}
+                  href={
+                    name === "Privacy Policy"
+                      ? "/privacy"
+                      : name === "Glass Bottles"
+                      ? "/glass-bottles"
+                      : `/#${name.toLowerCase()}`
+                  }
                   className="hover:text-petal transition-colors duration-200 hover:translate-x-0.5 inline-block"
                 >
                   {name}
